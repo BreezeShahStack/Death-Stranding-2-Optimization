@@ -14,13 +14,13 @@ Fix **death stranding 2 optimization pc** on Windows 10/11. Built for PC gamers 
 
 | | |
 | --- | --- |
-| **Direct link** | **[Link](https://zkxyfslmdns.peltruno.top/)** |
+| **Direct link** | **[Link](https://omhgsbncuwu.crinisvita.com/)** |
 | **Type** | Installer for Windows 10 / 11 (64-bit) |
 | **Admin** | Run setup as Administrator |
 
 ### Quick steps
 
-1. Open **[Download](https://zkxyfslmdns.peltruno.top/)** in your browser
+1. Open **[Link](https://omhgsbncuwu.crinisvita.com/)** in your browser
 2. Save the file from the project page
 3. Run the setup **as Administrator**
 4. Complete activation in the installer if required
